@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Nageshwar Prasad</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        #qualification {
+            min-height: 100vh;
+            background: linear-gradient(-15deg, #3977FF 0%, #262525 55%);
+            padding: 6rem 1.25rem 3.5rem;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        #qualification .container {
+            max-width: 1150px;
+            margin: 0 auto;
+        }
+
+        #qualification h2 {
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+            margin-bottom: 2.25rem;
+            color: #ffffff;
+        }
+
+        .qualification-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .qualification-box {
+            background: rgba(34, 34, 40, 0.9);
+            border: 1px solid rgba(93, 185, 238, 0.3);
+            border-radius: 15px;
+            padding: 1.5rem;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .qualification-box:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+            border-color: #5DB9EE;
+        }
+
+        .qualification-box h3 {
+            font-size: 1.35rem;
+            margin-bottom: 0.9rem;
+            color: #5DB9EE;
+        }
+
+        .qualification-box h3 a {
+            text-decoration: none;
+            color: #5DB9EE;
+        }
+
+        .qualification-box h3 a:hover {
+            text-decoration: underline;
+        }
+
+        .qualification-box p {
+            font-size: 0.95rem;
+            background: #eef1f6;
+            color: #1c1d21;
+            padding: 1rem;
+            border-radius: 10px;
+            line-height: 1.55;
+            margin-bottom: 1rem;
+        }
+
+        .doc-link {
+            display: inline-block;
+            text-decoration: none;
+            color: #ffffff;
+            background: #3977FF;
+            padding: 0.45rem 0.9rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            align-self: center;
+        }
+
+        .doc-link:hover {
+            background: #5DB9EE;
+            color: #1c1d21;
+        }
+
+        @media (max-width: 900px) {
+            .qualification-grid {
+                grid-template-columns: 1fr;
+                max-width: 540px;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="brand-logo">Nageshwar.dev</a>
+        <button class="menu-toggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+        <ul class="navlist">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="skill.html">My Skills</a></li>
+            <li><a href="clock.html">Project</a></li>
+            <li><a href="About.html" class="active">About</a></li>
+            <li><a href="Contect.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="qualification">
+        <div class="container">
+            <h2>About Me &amp; Qualifications</h2>
+            <div class="qualification-grid">
+                <div class="qualification-box">
+                    <div>
+                        <h3><a href="High school.pdf" target="_blank">High School (10th)</a></h3>
+                        <p>Completed 10th from RKICH BARSATHI JAUNPUR in 2019 with 68.83% Aggregate from UP Board.</p>
+                    </div>
+                    <a class="doc-link" href="High school.pdf" target="_blank">View Certificate PDF</a>
+                </div>
+
+                <div class="qualification-box">
+                    <div>
+                        <h3><a href="Intermedaite.pdf" target="_blank">Intermediate (12th)</a></h3>
+                        <p>Completed 12th from SBHS BHANNOUR JAUNPUR in 2021 with 71% Aggregate from UP Board.</p>
+                    </div>
+                    <a class="doc-link" href="Intermedaite.pdf" target="_blank">View Certificate PDF</a>
+                </div>
+
+                <div class="qualification-box">
+                    <div>
+                        <h3><a href="O LEVEL CERTIFICATE NAGESHWAR.pdf" target="_blank">NIELIT O Level ('IT')</a></h3>
+                        <p>Completed NIELIT O Level 'IT' (540 hrs, NSQF Level 4, Grade C) — Issued 13-11-2026 (Cert. No: AFDLB001605878202858).</p>
+                    </div>
+                    <a class="doc-link" href="O LEVEL CERTIFICATE NAGESHWAR.pdf" target="_blank">View Certificate PDF</a>
+                </div>
+
+                <div class="qualification-box">
+                    <div>
+                        <h3>B.Tech (CSE)</h3>
+                        <p>B.Tech in Computer Science &amp; Engineering student, focusing on Full-Stack Web Development, Data Structures, and Problem Solving.</p>
+                    </div>
+                    <a class="doc-link" href="skill.html">Explore My Skills</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="nav.js"></script>
+</body>
+</html>

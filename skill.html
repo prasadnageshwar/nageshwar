@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills | Nageshwar Prasad</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .skills-page {
+            min-height: 100vh;
+            padding: 6rem 1.25rem 3rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #262525 0%, #1b1c26 100%);
+        }
+
+        .skill-container {
+            background-color: #2f2e33;
+            padding: 2rem;
+            border-radius: 14px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            width: 100%;
+            max-width: 520px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .skill-container h1 {
+            text-align: center;
+            margin-bottom: 1.75rem;
+            font-size: clamp(1.4rem, 3vw, 1.9rem);
+            color: #5DB9EE;
+        }
+
+        .skill {
+            margin-bottom: 1.35rem;
+        }
+
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.45rem;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
+        .progress {
+            background-color: #1c1c21;
+            border-radius: 20px;
+            overflow: hidden;
+            height: 18px;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #5DB9EE, #3977FF);
+            border-radius: 20px;
+            width: 0;
+            transition: width 1.2s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="brand-logo">Nageshwar.dev</a>
+        <button class="menu-toggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+        <ul class="navlist">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="skill.html" class="active">My Skills</a></li>
+            <li><a href="clock.html">Project</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Contect.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="skills-page">
+        <div class="skill-container">
+            <h1>MY SKILLS</h1>
+
+            <div class="skill">
+                <div class="skill-header"><span>HTML5</span><span>90%</span></div>
+                <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-header"><span>CSS3</span><span>75%</span></div>
+                <div class="progress"><div class="progress-bar" data-width="75%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-header"><span>JavaScript</span><span>50%</span></div>
+                <div class="progress"><div class="progress-bar" data-width="50%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-header"><span>Python &amp; CS Fundamentals</span><span>70%</span></div>
+                <div class="progress"><div class="progress-bar" data-width="70%"></div></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="nav.js"></script>
+    <script>
+        window.addEventListener("DOMContentLoaded", function () {
+            document.querySelectorAll(".progress-bar").forEach(function (bar) {
+                setTimeout(function () {
+                    bar.style.width = bar.getAttribute("data-width");
+                }, 150);
+            });
+        });
+    </script>
+</body>
+</html>
